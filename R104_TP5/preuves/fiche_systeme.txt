@@ -1,0 +1,11 @@
+FICHE SYSTEME
+Systeme : Debian GNU/Linux 12 (bookworm)
+Processeur : Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+Dossier de travail : /workspaces/R104-TP5_FRANCK_LOUSSIEF/R104_TP5
+Memoire en Mio :
+               total        used        free      shared  buff/cache   available
+Mem:            7941        2347         438          65        5535        5593
+Swap:              0           0           0
+Espace du systeme de fichiers courant :
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/loop4       32G  948M   29G   4% /workspaces
